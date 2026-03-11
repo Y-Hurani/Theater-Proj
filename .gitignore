@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment / secrets
+*.env
+*.json
+*.key
+*.pem
+
+# Virtual environments
+movie_schedule_env/
+venv/
+env/
+
+# Old data
+old_schedules/
+*.csv
+*.xlsx
+
+# Windows metadata
+*.DS_Store
+*.lnk
